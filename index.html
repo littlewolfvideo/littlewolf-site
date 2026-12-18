@@ -488,6 +488,61 @@ html{-webkit-tap-highlight-color:transparent}
 }
 
 /* ---------- reduced motion: everything lands in its final state ---------- */
+/* ---------- monthly filming plan: a live sample page in a phone ---------- */
+.plan-sec .h2 .l{display:block}
+.plan-lede{margin-top:22px}
+.plan-key{margin-top:26px;border-top:2px solid rgba(255,255,255,.9)}
+.plan-key li{display:flex;align-items:center;gap:14px;padding-block:14px;border-bottom:1.5px solid rgba(255,255,255,.26);font-size:19px;font-weight:700;line-height:1.25}
+.plan-key .fp-tag{width:86px;height:26px;font-size:15px;justify-content:center}
+.fp-tag{display:inline-flex;align-items:center;flex:none;border-radius:6px;font-family:var(--display);font-weight:900;letter-spacing:.12em;text-transform:uppercase;line-height:1;white-space:nowrap}
+.fp-tag.reach{background:var(--accent);color:var(--ink)}
+.fp-tag.trust{background:var(--light);color:var(--ink)}
+.fp-tag.booking{box-shadow:inset 0 0 0 2px var(--white);color:var(--white)}
+.plan-fig{position:relative;display:flex;flex-direction:column;align-items:center;padding-top:10px}
+.fp-stack{position:relative;width:min(78vw,320px);aspect-ratio:9/16;margin-left:min(10vw,48px)}
+.fp-phone,.fp-back{position:absolute;inset:0;padding:5px;border-radius:30px;background:var(--dark);box-shadow:0 0 0 1px rgba(255,255,255,.16),0 40px 70px -30px rgb(var(--shadow-v) / .9);transition:transform .6s var(--ease)}
+.fp-back{transform:translate(-16%,4%) rotate(-6deg) scale(.9);opacity:.92}
+.fp-phone{transform:rotate(3deg)}
+@media (hover:hover){.plan-fig:hover .fp-phone{transform:rotate(1deg) translateY(-6px)}.plan-fig:hover .fp-back{transform:translate(-34%,6%) rotate(-10deg) scale(.9)}}
+.fp-phone,.fp-back{container-type:inline-size}
+.fp-page{position:relative;height:100%;border-radius:25px;overflow:hidden;background:var(--dark);color:var(--white);font-family:var(--body);padding:6.5cqw 6.4cqw 0}
+.fp-back .fp-page{background:radial-gradient(120% 55% at 0% 0%,rgb(var(--main-lift-v) / .95),rgb(var(--main-lift-v) / 0) 70%),linear-gradient(180deg,var(--main),var(--main-low))}
+.fp-head{display:flex;align-items:center;justify-content:space-between}
+.fp-logo{height:4.4cqw;width:auto}
+.fp-count{font-family:var(--display);font-weight:800;font-size:3.3cqw;letter-spacing:.08em;color:var(--haze)}
+.fp-count b{color:var(--white);font-weight:800}
+.fp-page .fp-tag{height:4.3cqw;padding:0 1.8cqw;font-size:2.7cqw;border-radius:1.3cqw}
+.fp-page .fp-tag.booking{box-shadow:inset 0 0 0 .4cqw var(--white)}
+.fp-top{display:flex;align-items:center;gap:2.38cqw;margin-top:6.91cqw}
+.fp-num{font-family:var(--display);font-weight:900;font-size:4.10cqw;color:var(--accent);letter-spacing:.04em}
+.fp-len{margin-left:auto;font-size:2.59cqw;font-weight:500;color:var(--haze)}
+.fp-title{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:9.6cqw;line-height:.9;margin-top:2.38cqw}
+.fp-idea{margin-top:2.70cqw;font-size:3.24cqw;line-height:1.38;font-weight:500;color:var(--mist)}
+.fp-label{display:flex;align-items:center;gap:2.16cqw;margin-top:4.75cqw;font-family:var(--display);font-weight:800;font-size:3.13cqw;letter-spacing:.14em;text-transform:uppercase}
+.fp-label::after{content:"";flex:1;height:1px;background:rgba(243,233,221,.16)}
+.fp-shots{margin-top:1.30cqw}
+.fp-shots li{display:flex;gap:2.38cqw;align-items:center;padding:1.24cqw 0;font-size:3.13cqw;line-height:1.3;font-weight:500;border-bottom:1px solid rgba(243,233,221,.08)}
+.fp-shots li:last-child{border-bottom:0}
+.fp-shots .n{flex:none;width:4.54cqw;height:4.54cqw;border-radius:50%;box-shadow:inset 0 0 0 .36cqw var(--accent);color:var(--accent);font-size:2.38cqw;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+.fp-say{margin-top:2.16cqw;background:var(--tile);border-radius:3.24cqw;padding:3.02cqw 3.46cqw 3.24cqw;border-left:.8cqw solid var(--accent)}
+.fp-say p{font-size:3.24cqw;line-height:1.42;font-weight:500}
+.fp-say p + p{margin-top:1.30cqw}
+.fp-say .note{font-size:2.4cqw;color:var(--haze);margin-bottom:1.6cqw}
+.fp-say .dir{font-size:2.70cqw;color:var(--haze);font-style:italic;font-weight:400}
+.fp-foot{position:absolute;left:6.4cqw;right:6.4cqw;bottom:3.6cqw;display:flex;justify-content:space-between;font-size:2.2cqw;font-weight:500;color:var(--haze)}
+.fp-pill{display:inline-flex;align-items:center;height:5cqw;padding:0 2.3cqw;border-radius:1.5cqw;background:var(--accent);color:var(--ink);font-family:var(--display);font-weight:900;font-size:3cqw;letter-spacing:.14em;text-transform:uppercase;margin-top:44cqw}
+.fp-month{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:19cqw;line-height:.86;margin-top:3cqw}
+.fp-client{font-size:4.2cqw;font-weight:700;margin-top:2cqw}
+.fp-list{margin-top:4.5cqw;border-top:.4cqw solid rgba(255,255,255,.85)}
+.fp-list li{display:flex;align-items:center;gap:2.5cqw;height:6.7cqw;border-bottom:1px solid rgba(243,233,221,.16);font-size:2.9cqw;font-weight:500}
+.fp-list .n{font-family:var(--display);font-weight:800;font-size:3.2cqw;color:var(--accent);width:4cqw}
+.fp-list .t{flex:1}
+.plan-cap{margin-top:30px;font-size:15px;color:var(--mist);text-align:center}
+@media (min-width:900px){
+  .plan-sec .split{align-items:center}
+  .fp-stack{width:340px;margin-left:120px}
+  .plan-fig{padding-top:0}
+}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none !important;transition:none !important}
@@ -601,6 +656,62 @@ html{-webkit-tap-highlight-color:transparent}
       <li>Shared dashboard to send clips and approve</li>
       <li>Monthly review of what worked</li>
     </ul>
+  </div>
+</section>
+
+
+<section class="plan-sec" aria-labelledby="plan-h" data-ch="Your monthly filming plan">
+  <div class="wrap split">
+    <div>
+      <h2 class="display h2" id="plan-h"><span class="l">Your monthly</span> <span class="l">filming plan</span></h2>
+      <p class="lede measure plan-lede">Every month starts with a plan like this. One page per video: what it’s for, what to film and what to say.</p>
+      <ul class="plan-key">
+        <li><span class="fp-tag reach">Reach</span>New people see you</li>
+        <li><span class="fp-tag trust">Trust</span>They pick you</li>
+        <li><span class="fp-tag booking">Booking</span>They book</li>
+      </ul>
+    </div>
+    <figure class="plan-fig">
+      <div class="fp-stack" role="img" aria-label="Sample page from a monthly filming plan: video 1, The rain misses these, with a shot list and a script">
+        <div class="fp-back" aria-hidden="true"><div class="fp-page">
+          <div class="fp-head"><svg class="fp-logo" viewBox="0 0 628 120" focusable="false"><use href="#logo"/></svg></div>
+          <span class="fp-pill">Filming plan</span>
+          <p class="fp-month">January</p>
+          <p class="fp-client">Your business</p>
+          <ol class="fp-list">
+            <li><span class="n">01</span><span class="t">The rain misses these</span><span class="fp-tag reach">Reach</span></li>
+            <li><span class="n">02</span><span class="t">It came in with two dogs</span><span class="fp-tag trust">Trust</span></li>
+            <li><span class="n">03</span><span class="t">What a full valet costs</span><span class="fp-tag booking">Booking</span></li>
+            <li><span class="n">04</span><span class="t">This isn’t a car review</span><span class="fp-tag reach">Reach</span></li>
+          </ol>
+        </div></div>
+        <div class="fp-phone" aria-hidden="true"><div class="fp-page">
+          <div class="fp-head"><svg class="fp-logo" viewBox="0 0 628 120" focusable="false"><use href="#logo"/></svg><span class="fp-count"><b>01</b> / 08</span></div>
+          <div class="fp-top"><span class="fp-num">01</span><span class="fp-tag reach">Reach</span><span class="fp-len">30–40 s</span></div>
+          <p class="fp-title">The rain misses these</p>
+          <p class="fp-idea">Most people think the rain keeps their car clean. Show what it leaves behind.</p>
+          <p class="fp-label">Film</p>
+          <ol class="fp-shots">
+            <li><span class="n">1</span>Dirty car after rain, slow walk around it</li>
+            <li><span class="n">2</span>Inside the door shuts, close up</li>
+            <li><span class="n">3</span>Wheel barrels and brake dust, close up</li>
+            <li><span class="n">4</span>Low down on the sills and bumpers</li>
+            <li><span class="n">5</span>Foam going on, then the rinse</li>
+            <li><span class="n">6</span>The same spots, clean</li>
+          </ol>
+          <p class="fp-label">Say</p>
+          <div class="fp-say">
+            <p>You never need to wash your car. The rain does it for you.</p>
+            <p class="dir">(pause)</p>
+            <p>Except it doesn’t. This is what it leaves behind.</p>
+            <p>Door shuts, wheel barrels, and everything low down where the road spray hits.</p>
+            <p>One proper wash and you can see the difference straight away.</p>
+          </div>
+          <div class="fp-foot"><span>Your business · January</span><span>2</span></div>
+        </div></div>
+      </div>
+      <figcaption class="plan-cap">Sample page</figcaption>
+    </figure>
   </div>
 </section>
 
