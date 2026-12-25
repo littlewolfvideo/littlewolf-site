@@ -570,21 +570,28 @@ html:not(.js) .film-tag{display:none}
 .vs-end .vs-close{margin-top:0}
 .vs-end .film{min-width:0;margin-inline:-8px}
 
-/* ---------- phones: the first screen is one straight window, as wide as the title and the button. in it a glove holds a phone, and the phone lights up like it just got a message ---------- */
+/* ---------- phones: the first screen is one straight window with the exact 4:5 shape of the film, so the film fills it corner to corner. in it a glove holds a phone, and the phone lights up like it just got a message ---------- */
 @media (max-width:599.98px){
-  .first{display:flex;flex-direction:column;min-height:100vh;min-height:100svh;padding-bottom:calc(clamp(24px,5*var(--vh),44px) + env(safe-area-inset-bottom,0px))}
+  .first{display:flex;flex-direction:column;min-height:100vh;min-height:100svh;padding-bottom:calc(14px + env(safe-area-inset-bottom,0px));
+    --sh:1vh;--w:calc(100*var(--vw) - 2*var(--pad));--gt:clamp(6px,1.1*var(--sh),14px);--gb:clamp(12px,1.9*var(--sh),20px);
+    /* title, film and button are one column. its width (--c) is worked out from the free height, so everything fits the first screen and the film is as big as it can be. title height = .411 x width, film = 1.25 x width */
+    --free:calc(100*var(--sh) - 66px - var(--gt) - var(--gb) - 60px - 14px - env(safe-area-inset-bottom,0px));
+    --c:min(var(--w),max(calc((var(--free) + 2px)*.602),calc(var(--w)*.8)));
+    --fw:min(var(--c),max(170px,calc((var(--free) - var(--c)*.411 + 2px)*.8)));--fh:calc((var(--fw) - 8px)*1.25 + 8px)}
+  @supports (height:1svh){.first{--sh:1svh}}
   .hero{background:radial-gradient(130% 330px at 50% 0,rgb(var(--main-lift-v) / .8),rgb(var(--main-lift-v) / 0) 100%),linear-gradient(180deg,var(--main),var(--main-low))}
   .top{justify-content:center;padding-block:10px 0}
   .top-mail{display:none}
   .brand-logo{height:30px}
-  .hero-copy{position:relative;z-index:1;padding-top:12px}
+  .hero-copy{position:relative;z-index:1;padding-top:10px;margin-top:auto}
   .hero-title{text-align:center;text-shadow:0 .05em 0 rgb(var(--dark-v) / .6)}
-  .hero-title .l{padding-inline:.06em;margin-inline:-.06em}
-  .intro{flex:1;display:flex;flex-direction:column;gap:0;margin-top:0}
+  .hero-title .l{padding-inline:.06em;margin-inline:-.06em;font-size:calc(var(--c)/var(--em))}
+  .intro{display:block;margin:0 0 auto}
   .intro .shape,.intro .hero-line,.intro .cover-text,.intro .film-time{display:none}
-  .intro .film{flex:1;margin:clamp(6px,1.4*var(--vh),14px) 0 clamp(14px,2.2*var(--vh),20px);min-height:max(calc(58*var(--vw)),228px)}
+  .intro .film{width:var(--fw);height:var(--fh);margin:var(--gt) auto var(--gb)}
   .intro .frame{position:absolute;inset:0}
   .intro .player{height:100%;aspect-ratio:auto}
+  .intro .player:not(:fullscreen) video{object-fit:cover}
   .intro .cover{background:var(--dark) url(intro-hand.webp) 50% 50%/auto 100% no-repeat}
   .intro .cover::before{background:url(intro-hand-lit.webp) 50% 50%/auto 100% no-repeat;opacity:0;animation:wake 4.2s 1.4s linear infinite}
   .intro .frame::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:0 0 0 1.5px rgb(127 210 255 / .75),0 0 46px 2px rgb(82 192 255 / .5);opacity:0;animation:wake 4.2s 1.4s linear infinite}
@@ -594,7 +601,8 @@ html:not(.js) .film-tag{display:none}
   .intro .film-end{background:linear-gradient(rgb(var(--dark-v) / .84),rgb(var(--dark-v) / .84)),url(intro-hand.webp) 50% 50%/auto 100% no-repeat}
   .intro .film-ask{font-size:calc(min(42px,calc(10.4*var(--vw)))*var(--ds3));max-width:8.6em;text-wrap:balance}
   .intro .film-end .btn{display:none} /* the same button is right below */
-  .intro .hero-cta{margin-top:0}
+  .intro .hero-cta{width:max(var(--c),min(100%,250px));margin:0 auto}
+  .intro .hero-cta .btn{padding-inline:12px}
   .hero-work{margin-top:34px}
 }
 @keyframes wake{0%{opacity:0}3%{opacity:1}7%{opacity:.15}11%{opacity:1}30%{opacity:.92}58%,100%{opacity:0}}
